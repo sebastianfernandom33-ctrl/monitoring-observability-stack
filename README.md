@@ -1,36 +1,59 @@
 # Monitoring & Observability Stack
 
-Cloud-native monitoring and observability environment using Prometheus and Grafana deployed on Amazon EKS.
+Production-style monitoring and observability environment deployed on Amazon EKS using Prometheus and Grafana.
+
+---
+
+## Overview
+
+This project demonstrates a cloud-native observability stack designed to monitor Kubernetes workloads, infrastructure metrics and deployment behavior in real time.
 
 ---
 
 ## Stack
 
-- Prometheus
-- Grafana
-- Kubernetes
-- Amazon EKS
-- Helm
+| Technology | Purpose |
+|---|---|
+| Prometheus | Metrics collection |
+| Grafana | Visualization dashboards |
+| Kubernetes | Container orchestration |
+| Amazon EKS | Managed Kubernetes |
+| Helm | Monitoring deployment |
 
 ---
 
 ## Features
 
-- Infrastructure monitoring
-- Kubernetes metrics
-- Dashboard visualization
-- Pod observability
-- Real-time metrics
-- Production-style monitoring stack
+- Kubernetes cluster monitoring
+- Infrastructure observability
+- Real-time metrics visualization
+- Pod health monitoring
+- Production-style dashboards
+- Cloud-native monitoring workflows
 
 ---
 
-## Monitoring Components
+## Components
 
 - Prometheus Server
 - Grafana Dashboards
 - Node Exporter
 - kube-state-metrics
+- Alertmanager
+
+---
+
+## Screenshots
+
+### Monitoring Stack
+
+![Monitoring Stack](./screenshots/monitoring-pods.png)
+
+---
+
+### Prometheus Metrics
+
+![Prometheus](./screenshots/prometheus.png)
 
 ---
 
@@ -38,8 +61,19 @@ Cloud-native monitoring and observability environment using Prometheus and Grafa
 
 helm install monitoring prometheus-community/kube-prometheus-stack
 
----
+## Observability Goals
 
-## Screenshots
+The monitoring stack was configured to provide visibility into:
 
-Monitoring dashboards and observability workflows running on Kubernetes.
+Infrastructure metrics
+Kubernetes workloads
+Pod availability
+Traffic behavior
+Canary deployment monitoring
+Cluster health
+
+## Author
+
+Sebastian Martinez
+
+Cloud & DevOps Engineer
